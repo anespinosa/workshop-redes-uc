@@ -13,7 +13,7 @@ Durante dos días, las y los participantes conocerán las ideas centrales del an
 - Reconocer los conceptos y preguntas de investigación propios del análisis de redes sociales.
 - Distinguir entre enfoques cuantitativos y cualitativos para estudiar redes, incluyendo ego-redes y redes institucionales.
 - Describir y visualizar redes usando R.
-- Conocer los fundamentos de la modelación estadística de redes sociales.
+- Conocer los fundamentos de la modelación estadística de redes sociales, incluyendo modelos para redes que cambian en el tiempo (SAOM).
 
 ## ¿A quién está dirigido?
 
@@ -23,7 +23,7 @@ Estudiantes de doctorado en Psicología y Sociología UC. No se requiere experie
 
 **Fecha:** lunes 18 y martes 19 de enero de 2027.
 
-**Lugar:** por confirmar, Pontificia Universidad Católica de Chile.
+**Lugar:** Facultad de Ciencias Sociales, Pontificia Universidad Católica de Chile (por confirmar).
 
 ## Contacto
 
