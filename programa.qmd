@@ -11,6 +11,7 @@ El programa está sujeto a cambios.
 
 | Hora | Lunes 18 de enero | Martes 19 de enero |
 |------|-------|--------|
+| 8:45–9:00 | Bienvenida y presentación del workshop [Alejandro Espinosa-Rada]{.docente} | |
 | 9:00–10:10 | Introducción al análisis de redes sociales [Francisca Ortiz Ruiz]{.docente} | Redes a través de la gramática institucional [Karina Arias]{.docente} |
 | 10:20–11:30 | Análisis de redes sociales [Francisca Ortiz Ruiz]{.docente} | Diseño y análisis de ego-redes [Alejandro Plaza]{.docente} |
 | 11:40–12:50 | Redes cualitativas [Francisca Ortiz Ruiz]{.docente} | Introducción a la estadística de redes sociales [Roberto Cantillán]{.docente} |
