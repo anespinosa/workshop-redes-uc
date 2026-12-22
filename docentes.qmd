@@ -44,7 +44,7 @@ Las y los docentes del workshop forman parte del [Grupo de Redes Sociales UC](ht
   <div>
     <div class="docente-nombre">Roberto Cantillán</div>
     <div class="docente-cargo">Candidato a Doctor en Sociología, Pontificia Universidad Católica de Chile</div>
-    <p>Su investigación cruza la sociología del trabajo, la ciencia de redes y la desigualdad: cómo se difunden los requerimientos de habilidades entre ocupaciones, cuándo los vínculos persisten o se disuelven, y cómo la estructura de las redes moldea la difusión de recursos y la movilidad social y espacial. Integra el Grupo de Redes Sociales UC.
+    <p>Su investigación cruza la sociología del trabajo, la ciencia de redes y la desigualdad: cómo se difunden los requerimientos de habilidades entre ocupaciones, cuándo los vínculos persisten o se disuelven, y cómo la estructura de las redes moldea la difusión de recursos y la movilidad social y espacial.
     <a href="https://rcantillan.github.io">Sitio web</a></p>
     <div class="docente-sesiones"><strong>Sesión:</strong> Introducción a la estadística de redes sociales</div>
   </div>
