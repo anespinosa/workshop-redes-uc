@@ -30,6 +30,17 @@ Las y los docentes del workshop forman parte del [Grupo de Redes Sociales UC](ht
 </div>
 
 <div class="docente-card">
+  <div class="docente-foto"><img src="img/luengo.jpg" alt="Daniela Luengo"></div>
+  <div>
+    <div class="docente-nombre">Daniela Luengo</div>
+    <div class="docente-cargo">Profesora Asistente, College UC y Facultad de Educación UC</div>
+    <p>Doctora en Política Educativa (University of Rochester). Combina economía de la educación, métodos cuasi-experimentales y análisis de redes para estudiar trayectorias formativo-laborales, equidad e inclusión, y la adopción de innovaciones en sistemas escolares. Dirige un proyecto FONDECYT de Postdoctorado sobre redes entre actores educacionales en Magallanes y un proyecto de la William T. Grant Foundation sobre vivienda, redes y movilidad juvenil en Detroit.
+    <a href="https://educacion.uc.cl/cuerpo-academico/planta-ordinaria/luengo-daniela/">Perfil</a></p>
+    <div class="docente-sesiones"><strong>Sesiones:</strong> Introducción al análisis de redes sociales utilizando R · Análisis descriptivo avanzado utilizando R</div>
+  </div>
+</div>
+
+<div class="docente-card">
   <div class="docente-foto"><img src="img/arias.jpg" alt="Karina Arias"></div>
   <div>
     <div class="docente-nombre">Karina Arias</div>
@@ -59,17 +70,6 @@ Las y los docentes del workshop forman parte del [Grupo de Redes Sociales UC](ht
     <p>Su investigación cruza la sociología del trabajo, la ciencia de redes y la desigualdad: cómo se difunden los requerimientos de habilidades entre ocupaciones, cuándo los vínculos persisten o se disuelven, y cómo la estructura de las redes moldea la difusión de recursos y la movilidad social y espacial.
     <a href="https://rcantillan.github.io">Sitio web</a></p>
     <div class="docente-sesiones"><strong>Sesión:</strong> Introducción a la estadística de redes sociales</div>
-  </div>
-</div>
-
-<div class="docente-card">
-  <div class="docente-foto"><img src="img/luengo.jpg" alt="Daniela Luengo"></div>
-  <div>
-    <div class="docente-nombre">Daniela Luengo</div>
-    <div class="docente-cargo">Profesora Asistente, College UC y Facultad de Educación UC</div>
-    <p>Doctora en Política Educativa (University of Rochester). Combina economía de la educación, métodos cuasi-experimentales y análisis de redes para estudiar trayectorias formativo-laborales, equidad e inclusión, y la adopción de innovaciones en sistemas escolares. Dirige un proyecto FONDECYT de Postdoctorado sobre redes entre actores educacionales en Magallanes y un proyecto de la William T. Grant Foundation sobre vivienda, redes y movilidad juvenil en Detroit.
-    <a href="https://educacion.uc.cl/cuerpo-academico/planta-ordinaria/luengo-daniela/">Perfil</a></p>
-    <div class="docente-sesiones"><strong>Sesiones:</strong> Introducción al análisis de redes sociales utilizando R · Análisis descriptivo avanzado utilizando R</div>
   </div>
 </div>
 ```
