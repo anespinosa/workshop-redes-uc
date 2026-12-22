@@ -35,7 +35,7 @@ Las y los docentes del workshop forman parte del [Grupo de Redes Sociales UC](ht
     <div class="docente-cargo">Investigador, MIDE UC, Pontificia Universidad Católica de Chile</div>
     <p>Sociólogo (Universidad de Chile) y Magíster en Sociología (UC), con estudios doctorales en el grupo DYNAMICS (Hertie School y Humboldt-Universität zu Berlin). Investiga redes personales, movilidad social, desigualdad y actitudes políticas con métodos cuantitativos y longitudinales. Entre 2017 y 2022 fue coordinador técnico del Estudio Longitudinal Social de Chile (ELSOC) en COES.
     <a href="https://theclassproject.cl/equipo/alejandro-plaza/">Perfil</a></p>
-    <div class="docente-sesiones"><strong>Sesión:</strong> Análisis de ego-redes</div>
+    <div class="docente-sesiones"><strong>Sesión:</strong> Diseño y análisis de ego-redes</div>
   </div>
 </div>
 
