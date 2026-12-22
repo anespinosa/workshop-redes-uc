@@ -1,0 +1,32 @@
+---
+title: Workshop de Análisis de Redes Sociales
+subtitle: '*Para estudiantes de los Doctorados en Psicología y en Sociología UC*'
+toc: false
+---
+
+Workshop organizado por el [Grupo de Redes Sociales UC](https://socialnetworksuc.cl/es/) a solicitud de estudiantes de los programas de Doctorado en Psicología y Doctorado en Sociología de la Pontificia Universidad Católica de Chile.
+
+## Objetivos
+
+Durante dos días, las y los participantes conocerán las ideas centrales del análisis de redes sociales y tendrán una primera experiencia práctica con datos de redes. Al finalizar, podrán:
+
+- Reconocer los conceptos y preguntas de investigación propios del análisis de redes sociales.
+- Distinguir entre enfoques cuantitativos y cualitativos para estudiar redes, incluyendo ego-redes y redes institucionales.
+- Describir y visualizar redes usando R.
+- Conocer los fundamentos de la modelación estadística de redes sociales.
+
+## ¿A quién está dirigido?
+
+Estudiantes de doctorado en Psicología y Sociología UC. No se requiere experiencia previa en análisis de redes. Para las sesiones prácticas conviene traer un computador con [R](https://cran.r-project.org/) y [RStudio](https://posit.co/download/rstudio-desktop/) instalados.
+
+## Fecha y lugar
+
+**Fecha:** por confirmar (lunes y martes).
+
+**Lugar:** por confirmar, Pontificia Universidad Católica de Chile.
+
+## Contacto
+
+Alejandro Espinosa-Rada<br>
+Instituto de Sociología, Pontificia Universidad Católica de Chile<br>
+[anespinosa@uc.cl](mailto:anespinosa@uc.cl)

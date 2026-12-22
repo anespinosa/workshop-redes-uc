@@ -1,0 +1,31 @@
+---
+title: Programa
+toc: false
+---
+
+::: {.callout-note}
+El programa está sujeto a cambios.
+:::
+
+::: {.programa}
+
+| Hora | Lunes | Martes |
+|------|-------|--------|
+| 9:00–10:10 | Introducción al análisis de redes sociales [Francisca Ortiz]{.docente} | Redes a través de la gramática institucional [Karina Arias]{.docente} |
+| 10:20–11:30 | Análisis de redes sociales [Francisca Ortiz]{.docente} | Análisis de ego-redes [Alejandro Plaza]{.docente} |
+| 11:40–12:50 | Redes cualitativas [Francisca Ortiz]{.docente} | Introducción a la estadística de redes sociales [Roberto Cantillán]{.docente} |
+| 12:50–14:10 | *Almuerzo* | *Almuerzo* |
+| 14:10–15:30 | Introducción al análisis de redes sociales utilizando R [Alejandro Espinosa-Rada]{.docente} | Por anunciar [Alejandro Espinosa-Rada]{.docente} |
+| 15:30–16:40 | Análisis descriptivo avanzado utilizando R [Alejandro Espinosa-Rada]{.docente} | Por anunciar [Alejandro Espinosa-Rada]{.docente} |
+
+:::
+
+Entre cada bloque hay una pausa de 10 minutos.
+
+## Lecturas recomendadas
+
+Borgatti, S. P., Everett, M. G., Johnson, J. C. & Agneessens, F. (2022). *Analyzing social networks using R*. Sage.
+
+Robins, G. (2015). *Doing social network research: Network-based research design for social scientists*. Sage.
+
+Light, R. & Moody, J. (Eds.) (2021). *The Oxford Handbook of Social Networks*. Oxford University Press.

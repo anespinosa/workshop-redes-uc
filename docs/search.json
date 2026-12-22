@@ -1,0 +1,58 @@
+[
+  {
+    "objectID": "docentes.html",
+    "href": "docentes.html",
+    "title": "Docentes",
+    "section": "",
+    "text": "Las y los docentes del workshop forman parte del Grupo de Redes Sociales UC o colaboran con él.\n\n  FO\n  \n    Francisca Ortiz\n    Investigadora, Escuela de Gobierno y Administración Pública, Universidad Mayor\n    Investiga redes de apoyo social, sistemas de cuidado y exclusión social. Es investigadora asociada del Grupo de Redes Sociales UC.\n    Perfil\n    Sesiones: Introducción al análisis de redes sociales · Análisis de redes sociales · Redes cualitativas\n  \n\n\n\n  \n  \n    Karina Arias\n    Profesora Asociada, Escuela de Gobierno UC\n    Doctora en Administración y Políticas Públicas (Florida State University). Estudia gobernanza metropolitana, cooperación intermunicipal y análisis de redes aplicado a la administración pública, con foco en cómo los gobiernos locales se coordinan frente a problemas comunes. Es investigadora responsable de un proyecto FONDECYT sobre redes de gobernanza metropolitana en Chile y Colombia.\n    Perfil\n    Sesión: Redes a través de la gramática institucional\n  \n\n\n\n  AP\n  \n    Alejandro Plaza\n     \n    Sesión: Análisis de ego-redes\n  \n\n\n\n  RC\n  \n    Roberto Cantillán\n    Estudiante de Doctorado en Sociología UC\n    Integrante del Grupo de Redes Sociales UC.\n    Sesión: Introducción a la estadística de redes sociales\n  \n\n\n\n  \n  \n    Alejandro Espinosa-Rada\n    Profesor Asistente, Instituto de Sociología UC\n    Doctor en Sociología (University of Manchester, Mitchell Centre for Social Network Analysis). Fue investigador postdoctoral y docente en el Social Networks Lab de ETH Zürich. Trabaja en sociología de las organizaciones, sociología de la ciencia, dinámica de grupos y análisis de redes sociales, además de métodos computacionales y software; es autor del paquete de R netmem. Dirige la Sociedad Chilena de Ciencia de Redes Sociales (ChiSocNet).\n    Perfil\n    Sesiones: Introducción al análisis de redes sociales utilizando R · Análisis descriptivo avanzado utilizando R · Sesiones del martes por la tarde"
+  },
+  {
+    "objectID": "programa.html",
+    "href": "programa.html",
+    "title": "Programa",
+    "section": "",
+    "text": "Nota\n\n\n\nEl programa está sujeto a cambios.\nEntre cada bloque hay una pausa de 10 minutos."
+  },
+  {
+    "objectID": "programa.html#lecturas-recomendadas",
+    "href": "programa.html#lecturas-recomendadas",
+    "title": "Programa",
+    "section": "Lecturas recomendadas",
+    "text": "Lecturas recomendadas\nBorgatti, S. P., Everett, M. G., Johnson, J. C. & Agneessens, F. (2022). Analyzing social networks using R. Sage.\nRobins, G. (2015). Doing social network research: Network-based research design for social scientists. Sage.\nLight, R. & Moody, J. (Eds.) (2021). The Oxford Handbook of Social Networks. Oxford University Press."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Workshop de Análisis de Redes Sociales",
+    "section": "",
+    "text": "Workshop organizado por el Grupo de Redes Sociales UC a solicitud de estudiantes de los programas de Doctorado en Psicología y Doctorado en Sociología de la Pontificia Universidad Católica de Chile."
+  },
+  {
+    "objectID": "index.html#objetivos",
+    "href": "index.html#objetivos",
+    "title": "Workshop de Análisis de Redes Sociales",
+    "section": "Objetivos",
+    "text": "Objetivos\nDurante dos días, las y los participantes conocerán las ideas centrales del análisis de redes sociales y tendrán una primera experiencia práctica con datos de redes. Al finalizar, podrán:\n\nReconocer los conceptos y preguntas de investigación propios del análisis de redes sociales.\nDistinguir entre enfoques cuantitativos y cualitativos para estudiar redes, incluyendo ego-redes y redes institucionales.\nDescribir y visualizar redes usando R.\nConocer los fundamentos de la modelación estadística de redes sociales."
+  },
+  {
+    "objectID": "index.html#a-quién-está-dirigido",
+    "href": "index.html#a-quién-está-dirigido",
+    "title": "Workshop de Análisis de Redes Sociales",
+    "section": "¿A quién está dirigido?",
+    "text": "¿A quién está dirigido?\nEstudiantes de doctorado en Psicología y Sociología UC. No se requiere experiencia previa en análisis de redes. Para las sesiones prácticas conviene traer un computador con R y RStudio instalados."
+  },
+  {
+    "objectID": "index.html#fecha-y-lugar",
+    "href": "index.html#fecha-y-lugar",
+    "title": "Workshop de Análisis de Redes Sociales",
+    "section": "Fecha y lugar",
+    "text": "Fecha y lugar\nFecha: por confirmar (lunes y martes).\nLugar: por confirmar, Pontificia Universidad Católica de Chile."
+  },
+  {
+    "objectID": "index.html#contacto",
+    "href": "index.html#contacto",
+    "title": "Workshop de Análisis de Redes Sociales",
+    "section": "Contacto",
+    "text": "Contacto\nAlejandro Espinosa-Rada Instituto de Sociología, Pontificia Universidad Católica de Chile anespinosa@uc.cl"
+  }
+]

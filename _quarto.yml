@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: docs
+
+lang: es
+
+website:
+  title: "Workshop de Análisis de Redes Sociales UC"
+  page-footer:
+    center: "Grupo de Redes Sociales UC · Pontificia Universidad Católica de Chile"
+  navbar:
+    pinned: true
+    left:
+      - href: index.qmd
+        text: Inicio
+      - href: programa.qmd
+        text: Programa
+      - href: docentes.qmd
+        text: Docentes
+    right:
+      - href: https://socialnetworksuc.cl/es/
+        text: Grupo de Redes Sociales UC
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true

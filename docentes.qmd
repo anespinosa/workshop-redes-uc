@@ -1,0 +1,60 @@
+---
+title: Docentes
+toc: false
+---
+
+Las y los docentes del workshop forman parte del [Grupo de Redes Sociales UC](https://socialnetworksuc.cl/es/equipo.html) o colaboran con él.
+
+```{=html}
+<div class="docente-card">
+  <div class="docente-foto"><div class="iniciales">FO</div></div>
+  <div>
+    <div class="docente-nombre">Francisca Ortiz</div>
+    <div class="docente-cargo">Investigadora, Escuela de Gobierno y Administración Pública, Universidad Mayor</div>
+    <p>Investiga redes de apoyo social, sistemas de cuidado y exclusión social. Es investigadora asociada del Grupo de Redes Sociales UC.
+    <a href="https://researchers.umayor.cl/es/persons/francisca-ortiz/">Perfil</a></p>
+    <div class="docente-sesiones"><strong>Sesiones:</strong> Introducción al análisis de redes sociales · Análisis de redes sociales · Redes cualitativas</div>
+  </div>
+</div>
+
+<div class="docente-card">
+  <div class="docente-foto"><img src="img/arias.jpg" alt="Karina Arias"></div>
+  <div>
+    <div class="docente-nombre">Karina Arias</div>
+    <div class="docente-cargo">Profesora Asociada, Escuela de Gobierno UC</div>
+    <p>Doctora en Administración y Políticas Públicas (Florida State University). Estudia gobernanza metropolitana, cooperación intermunicipal y análisis de redes aplicado a la administración pública, con foco en cómo los gobiernos locales se coordinan frente a problemas comunes. Es investigadora responsable de un proyecto FONDECYT sobre redes de gobernanza metropolitana en Chile y Colombia.
+    <a href="https://gobierno.uc.cl/profesores/karina-arias/">Perfil</a></p>
+    <div class="docente-sesiones"><strong>Sesión:</strong> Redes a través de la gramática institucional</div>
+  </div>
+</div>
+
+<div class="docente-card">
+  <div class="docente-foto"><div class="iniciales">AP</div></div>
+  <div>
+    <div class="docente-nombre">Alejandro Plaza</div>
+    <div class="docente-cargo">&nbsp;</div>
+    <div class="docente-sesiones"><strong>Sesión:</strong> Análisis de ego-redes</div>
+  </div>
+</div>
+
+<div class="docente-card">
+  <div class="docente-foto"><div class="iniciales">RC</div></div>
+  <div>
+    <div class="docente-nombre">Roberto Cantillán</div>
+    <div class="docente-cargo">Estudiante de Doctorado en Sociología UC</div>
+    <p>Integrante del Grupo de Redes Sociales UC.</p>
+    <div class="docente-sesiones"><strong>Sesión:</strong> Introducción a la estadística de redes sociales</div>
+  </div>
+</div>
+
+<div class="docente-card">
+  <div class="docente-foto"><img src="img/espinosa-rada.jpg" alt="Alejandro Espinosa-Rada"></div>
+  <div>
+    <div class="docente-nombre">Alejandro Espinosa-Rada</div>
+    <div class="docente-cargo">Profesor Asistente, Instituto de Sociología UC</div>
+    <p>Doctor en Sociología (University of Manchester, Mitchell Centre for Social Network Analysis). Fue investigador postdoctoral y docente en el Social Networks Lab de ETH Zürich. Trabaja en sociología de las organizaciones, sociología de la ciencia, dinámica de grupos y análisis de redes sociales, además de métodos computacionales y software; es autor del paquete de R <strong>netmem</strong>. Dirige la Sociedad Chilena de Ciencia de Redes Sociales (ChiSocNet).
+    <a href="https://sociologia.uc.cl/academicos-as/planta-academica/alejandro-espinosa-rada/">Perfil</a></p>
+    <div class="docente-sesiones"><strong>Sesiones:</strong> Introducción al análisis de redes sociales utilizando R · Análisis descriptivo avanzado utilizando R · Sesiones del martes por la tarde</div>
+  </div>
+</div>
+```

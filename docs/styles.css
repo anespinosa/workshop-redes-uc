@@ -1,0 +1,26 @@
+:root { --uc-azul: #0f4a8a; }
+.navbar { background-color: var(--uc-azul) !important; }
+h2 { color: var(--uc-azul); border-bottom: 2px solid #e3e9f2; padding-bottom: .2em; margin-top: 1.6em; }
+a { color: var(--uc-azul); }
+
+/* Programa */
+.programa table { font-size: .95em; }
+.programa td { vertical-align: top; }
+.programa .docente { display: block; color: #555; font-style: italic; font-size: .9em; }
+.programa tr.pausa td { background: #f3f5f8; color: #666; text-align: center; }
+
+/* Tarjetas de docentes */
+.docente-card { display: flex; align-items: flex-start; background: #f9f9f9; border-radius: 12px;
+  padding: 1.4em; margin-bottom: 1.6em; box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+.docente-foto { flex: 0 0 120px; margin-right: 1.4em; }
+.docente-foto img, .docente-foto .iniciales { width: 120px; height: 120px; border-radius: 50%;
+  object-fit: cover; border: 3px solid #ddd; }
+.docente-foto .iniciales { display: flex; align-items: center; justify-content: center;
+  background: var(--uc-azul); color: #fff; font-size: 2.2em; font-weight: 600; }
+.docente-nombre { font-size: 1.35em; font-weight: 700; }
+.docente-cargo { font-style: italic; color: #555; margin-bottom: .7em; }
+.docente-sesiones { font-size: .9em; color: #333; margin-top: .5em; }
+@media (max-width: 700px) {
+  .docente-card { flex-direction: column; align-items: center; text-align: center; }
+  .docente-foto { margin: 0 0 1em 0; }
+}
