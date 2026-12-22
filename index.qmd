@@ -4,6 +4,8 @@ subtitle: '*Para estudiantes de los Doctorados en Psicología y en Sociología U
 toc: false
 ---
 
+![Campus San Joaquín, Pontificia Universidad Católica de Chile. Foto: Pontificia Universidad Católica de Chile ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Campus_San_Joaqu%C3%ADn.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/))](figures/campus-san-joaquin.jpg){fig-alt="Estudiantes sentados en el pasto frente a un edificio del Campus San Joaquín"}
+
 Workshop organizado por el [Grupo de Redes Sociales UC](https://socialnetworksuc.cl/es/) a solicitud de estudiantes de los programas de Doctorado en Psicología y Doctorado en Sociología de la Pontificia Universidad Católica de Chile.
 
 ## Objetivos
