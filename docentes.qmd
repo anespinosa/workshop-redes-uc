@@ -7,12 +7,12 @@ Las y los docentes del workshop forman parte del [Grupo de Redes Sociales UC](ht
 
 ```{=html}
 <div class="docente-card">
-  <div class="docente-foto"><div class="iniciales">FO</div></div>
+  <div class="docente-foto"><img src="img/ortiz.jpg" alt="Francisca Ortiz Ruiz"></div>
   <div>
-    <div class="docente-nombre">Francisca Ortiz</div>
-    <div class="docente-cargo">Investigadora, Escuela de Gobierno y Administración Pública, Universidad Mayor</div>
-    <p>Investiga redes de apoyo social, sistemas de cuidado y exclusión social. Es investigadora asociada del Grupo de Redes Sociales UC.
-    <a href="https://researchers.umayor.cl/es/persons/francisca-ortiz/">Perfil</a></p>
+    <div class="docente-nombre">Francisca Ortiz Ruiz</div>
+    <div class="docente-cargo">Profesora Asistente, Centro de Economía y Políticas Sociales (CEAS) y Escuela de Gobierno y Administración Pública, Universidad Mayor</div>
+    <p>Doctora en Sociología (University of Manchester). Investiga la organización social del cuidado, el envejecimiento, la sociología relacional y las redes sociales, los métodos mixtos y el género en la ciencia. Es investigadora del Instituto Milenio para la Investigación del Cuidado (MICARE) y preside Women in Network Science (WiNS).
+    <a href="https://www.franciscaortizruiz.com">Sitio web</a></p>
     <div class="docente-sesiones"><strong>Sesiones:</strong> Introducción al análisis de redes sociales · Análisis de redes sociales · Redes cualitativas</div>
   </div>
 </div>
@@ -29,10 +29,12 @@ Las y los docentes del workshop forman parte del [Grupo de Redes Sociales UC](ht
 </div>
 
 <div class="docente-card">
-  <div class="docente-foto"><div class="iniciales">AP</div></div>
+  <div class="docente-foto"><img src="img/plaza.jpg" alt="Alejandro Plaza"></div>
   <div>
     <div class="docente-nombre">Alejandro Plaza</div>
-    <div class="docente-cargo">&nbsp;</div>
+    <div class="docente-cargo">Investigador, MIDE UC, Pontificia Universidad Católica de Chile</div>
+    <p>Sociólogo (Universidad de Chile) y Magíster en Sociología (UC), con estudios doctorales en el grupo DYNAMICS (Hertie School y Humboldt-Universität zu Berlin). Investiga redes personales, movilidad social, desigualdad y actitudes políticas con métodos cuantitativos y longitudinales. Entre 2017 y 2022 fue coordinador técnico del Estudio Longitudinal Social de Chile (ELSOC) en COES.
+    <a href="https://theclassproject.cl/equipo/alejandro-plaza/">Perfil</a></p>
     <div class="docente-sesiones"><strong>Sesión:</strong> Análisis de ego-redes</div>
   </div>
 </div>
@@ -41,8 +43,9 @@ Las y los docentes del workshop forman parte del [Grupo de Redes Sociales UC](ht
   <div class="docente-foto"><div class="iniciales">RC</div></div>
   <div>
     <div class="docente-nombre">Roberto Cantillán</div>
-    <div class="docente-cargo">Estudiante de Doctorado en Sociología UC</div>
-    <p>Integrante del Grupo de Redes Sociales UC.</p>
+    <div class="docente-cargo">Candidato a Doctor en Sociología, Pontificia Universidad Católica de Chile</div>
+    <p>Su investigación cruza la sociología del trabajo, la ciencia de redes y la desigualdad: cómo se difunden los requerimientos de habilidades entre ocupaciones, cuándo los vínculos persisten o se disuelven, y cómo la estructura de las redes moldea la difusión de recursos y la movilidad social y espacial. Integra el Grupo de Redes Sociales UC.
+    <a href="https://rcantillan.github.io">Sitio web</a></p>
     <div class="docente-sesiones"><strong>Sesión:</strong> Introducción a la estadística de redes sociales</div>
   </div>
 </div>

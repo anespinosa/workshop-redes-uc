@@ -1,5 +1,5 @@
 :root { --uc-azul: #0f4a8a; }
-.navbar { background-color: var(--uc-azul) !important; }
+
 h2 { color: var(--uc-azul); border-bottom: 2px solid #e3e9f2; padding-bottom: .2em; margin-top: 1.6em; }
 a { color: var(--uc-azul); }
 
@@ -14,7 +14,7 @@ a { color: var(--uc-azul); }
   padding: 1.4em; margin-bottom: 1.6em; box-shadow: 0 4px 12px rgba(0,0,0,.08); }
 .docente-foto { flex: 0 0 120px; margin-right: 1.4em; }
 .docente-foto img, .docente-foto .iniciales { width: 120px; height: 120px; border-radius: 50%;
-  object-fit: cover; border: 3px solid #ddd; }
+  object-fit: cover; object-position: center 20%; border: 3px solid #ddd; }
 .docente-foto .iniciales { display: flex; align-items: center; justify-content: center;
   background: var(--uc-azul); color: #fff; font-size: 2.2em; font-weight: 600; }
 .docente-nombre { font-size: 1.35em; font-weight: 700; }

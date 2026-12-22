@@ -10,6 +10,8 @@ website:
     center: "Grupo de Redes Sociales UC · Pontificia Universidad Católica de Chile"
   navbar:
     pinned: true
+    background: "#0f4a8a"
+    foreground: "#ffffff"
     left:
       - href: index.qmd
         text: Inicio
