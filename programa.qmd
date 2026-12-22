@@ -15,8 +15,8 @@ El programa está sujeto a cambios.
 | 10:20–11:30 | Análisis de redes sociales [Francisca Ortiz Ruiz]{.docente} | Diseño y análisis de ego-redes [Alejandro Plaza]{.docente} |
 | 11:40–12:50 | Redes cualitativas [Francisca Ortiz Ruiz]{.docente} | Introducción a la estadística de redes sociales [Roberto Cantillán]{.docente} |
 | 12:50–14:10 | *Almuerzo* | *Almuerzo* |
-| 14:10–15:30 | Introducción al análisis de redes sociales utilizando R [Alejandro Espinosa-Rada]{.docente} | Redes en el tiempo: introducción a los modelos estocásticos orientados al actor (SAOM) [Alejandro Espinosa-Rada]{.docente} |
-| 15:30–16:40 | Análisis descriptivo avanzado utilizando R [Alejandro Espinosa-Rada]{.docente} | SAOM en R con RSiena: selección e influencia social [Alejandro Espinosa-Rada]{.docente} |
+| 14:10–15:30 | Introducción al análisis de redes sociales utilizando R [Alejandro Espinosa-Rada]{.docente} | Redes en el tiempo: introducción a los modelos estocásticos orientados al actor (SAOM) [Daniela Luengo]{.docente} |
+| 15:30–16:40 | Análisis descriptivo avanzado utilizando R [Alejandro Espinosa-Rada]{.docente} | SAOM en R con RSiena: selección e influencia social [Daniela Luengo]{.docente} |
 
 :::
 
